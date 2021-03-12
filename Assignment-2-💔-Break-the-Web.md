@@ -1,4 +1,4 @@
-# Cookies and localStorage
+# Features
 ## Cookies
 **Waarvoor worden cookies precies gebruikt?**<br>
 Jouw bezoek aan websites levert bedrijven een schat aan gegevens. Er zijn bedrijven die meekijken tijdens het surfen, zoals Facebook en advertentienetwerken. Zulke bedrijven bewaren jouw surfgedrag in de cookies. Omdat die cookies niet altijd goed zijn voor je privacy is het een goede zet regelmatig de cookie bestanden op je pc op te ruimen.
