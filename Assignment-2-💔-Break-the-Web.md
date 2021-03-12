@@ -59,3 +59,15 @@ Websites kunnen bij de plaatsing van cookies ook persoonsgegevens verwerken. Uw 
 
 **Wat vind ik van de cookiewet?**<br>
 Ik vind het een goed idee dat je gebruikers vraagt welke cookie gegevens ze wel en niet willen laten uitlezen. Dit is wat veiliger voor je privacy.
+
+## localStorage
+**Wat is localStorage?**<br>
+Met de read-only eigenschap localStorage heb je toegang tot een Storage-object. De opgeslagen gegevens worden opgeslagen in een browsersessies. localStorage is vergelijkbaar met sessionStorage, hoewel gegevens die zijn opgeslagen in localStorage geen verlooptijd hebben, worden de gegevens die zijn opgeslagen in sessionStorage gewist wanneer de paginasessie eindigt, dat wil zeggen wanneer de pagina wordt gesloten. (Gegevens in een localStorage-object gemaakt in een "privé-browsing" of "incognito" -sessie worden gewist wanneer het laatste "privé" -tabblad wordt gesloten.)
+
+Gegevens die zijn opgeslagen in een van beide localStorage, zijn specifiek voor het protocol van de pagina. In het bijzonder gegevens die zijn opgeslagen door een script op een site waartoe toegang is verkregen via HTTP (bijv. Http://example.com), worden in een ander localStorage-object geplaatst van dezelfde site waartoe toegang is verkregen via HTTPS (bijv. Https://example.com) .
+
+De sleutels en de waarden zijn altijd in de UTF-16 DOMString-indeling, die twee bytes per teken gebruikt. Net als bij objecten worden sleutels met gehele getallen automatisch geconverteerd naar tekenreeksen.
+
+**Hoe zet je localStorage uit?**<br>
+![Disable localStorage](https://i.gyazo.com/e56ec9e25f87fda53f542b96e0fcc05f.png)
+
