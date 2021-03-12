@@ -40,6 +40,24 @@ Inloggen bij heel veel websites kan niet meer. Sommige websites geven je een err
 **Hoe zou je dat kunnen fixen?**<br>
 Door alle cookies in te schakelen, of alleen cookies van derden te blokkeren.
 
+**Verschillende soorten manieren om cookies te gebruiken**<br>
+- Sta alle cookies toe
+  - Sites kunnen cookies gebruiken om uw browse-ervaring te verbeteren, bijvoorbeeld om u aangemeld te houden of om items in uw winkelwagentje te onthouden
+  - Sites kunnen cookies gebruiken om uw browse-activiteit op verschillende sites te zien, bijvoorbeeld om advertenties te personaliseren
+
+- Blokkeer cookies van derden in Incognito
+  - Sites kunnen cookies gebruiken om uw browse-ervaring te verbeteren, bijvoorbeeld om u aangemeld te houden of om items in uw winkelwagentje te onthouden
+  - In incognito kunnen sites uw cookies niet gebruiken om uw browse-activiteit op verschillende sites te zien, bijvoorbeeld om advertenties te personaliseren. Functies op sommige sites kunnen defect raken.
+
+- Blokkeer cookies van derden
+  - Sites kunnen cookies gebruiken om uw browse-ervaring te verbeteren, bijvoorbeeld om u aangemeld te houden of om items in uw winkelwagentje te onthouden
+  - Sites kunnen uw cookies niet gebruiken om uw browse-activiteit op verschillende sites te zien, bijvoorbeeld om advertenties te personaliseren. Functies op sommige sites kunnen defect raken.
+
+- Blokkeer alle cookies (niet aanbevolen)
+  - Sites kunnen geen cookies gebruiken om uw browse-ervaring te verbeteren, bijvoorbeeld om u aangemeld te houden of om items in uw winkelwagentje te onthouden
+  - Sites kunnen uw cookies niet gebruiken om uw browse-activiteit op verschillende sites te zien, bijvoorbeeld om advertenties te personaliseren
+Functies op veel sites kunnen defect raken
+
 **De cookiewet**<br>
 Websites moeten bezoekers toestemming vragen voor plaatsing van cookies. De cookiewet maakt een uitzondering voor cookies die niet privacygevoelig zijn. Bijvoorbeeld voor cookies die bezoekersaantallen bijhouden.
 
