@@ -71,3 +71,9 @@ De sleutels en de waarden zijn altijd in de UTF-16 DOMString-indeling, die twee 
 **Hoe zet je localStorage uit?**<br>
 ![Disable localStorage](https://i.gyazo.com/e56ec9e25f87fda53f542b96e0fcc05f.png)
 
+# Bronnen
+## Wat zijn cookies?
+https://www.consumentenbond.nl/internet-privacy/wat-zijn-cookies#:~:text=Een%20cookie%20is%20een%20klein,websites%20waarbij%20je%20moet%20inloggen.
+
+## Cookies in- of uitschakelen
+https://support.google.com/accounts/answer/61416?co=GENIE.Platform%3DDesktop&hl=nl
